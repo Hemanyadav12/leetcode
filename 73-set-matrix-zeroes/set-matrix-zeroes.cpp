@@ -11,8 +11,8 @@ public:
                 }
             }
         }
-        for(int i = matrix.size()-1; i>=0; i--){
-            for(int j = matrix[0].size()-1; j>=1; j--){
+        for(int i=matrix.size()-1; i>=0; i--){
+            for(int j=matrix[0].size()-1; j>=1; j--){
                 if(matrix[0][j] == 0 || matrix[i][0] == 0) matrix[i][j] = 0;
             }
             if(col0 == 0) matrix[i][0] = 0;
